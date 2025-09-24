@@ -60,10 +60,8 @@ fun PhoneApp() {
                 .padding(8.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // 상단 상태표시줄 영역
             Spacer(modifier = Modifier.height(40.dp))
 
-            // 연락처 추가 버튼
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -71,7 +69,7 @@ fun PhoneApp() {
                 horizontalArrangement = Arrangement.End
             ) {
                 IconButton(
-                    onClick = { /* 상호작용 없음 */ }
+                    onClick = {}
                 ) {
                     Icon(
                         imageVector = Icons.Default.Add,
@@ -81,38 +79,32 @@ fun PhoneApp() {
                 }
             }
 
-            // 전화번호 표시 영역
             Text(
-                text = "02-120",
+                text = "010-7636-0969",
                 fontSize = 32.sp,
                 fontWeight = FontWeight.Light,
                 color = MaterialTheme.colorScheme.onBackground,
                 modifier = Modifier.padding(vertical = 32.dp)
             )
-
-            // 키패드
             KeypadGrid()
 
             Spacer(modifier = Modifier.weight(1f))
 
-            // 하단 버튼들
             BottomActions()
 
             Spacer(modifier = Modifier.height(16.dp))
 
-            // 영상통화 버튼
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.Center
             ) {
                 OutlinedButton(
-                    onClick = { /* 상호작용 없음 */ },
+                    onClick = {},
                     modifier = Modifier.padding(horizontal = 8.dp),
                     colors = ButtonDefaults.outlinedButtonColors(
                         contentColor = MaterialTheme.colorScheme.primary
                     )
                 ) {
-                    // 영상통화 아이콘을 텍스트로 대체
                     Text(
                         text = "📹",
                         fontSize = 20.sp,
@@ -186,12 +178,10 @@ fun BottomActions() {
         horizontalArrangement = Arrangement.SpaceEvenly,
         verticalAlignment = Alignment.CenterVertically
     ) {
-        // 빈 공간 (왼쪽)
         Spacer(modifier = Modifier.size(56.dp))
 
-        // 통화 버튼
         FloatingActionButton(
-            onClick = { /* 상호작용 없음 */ },
+            onClick = {},
             modifier = Modifier.size(64.dp),
             containerColor = Color(0xFF4CAF50),
             contentColor = Color.White
@@ -203,9 +193,8 @@ fun BottomActions() {
             )
         }
 
-        // 백스페이스(지우기) 버튼
         IconButton(
-            onClick = { /* 상호작용 없음 */ },
+            onClick = {},
             modifier = Modifier.size(56.dp)
         ) {
             Text(
